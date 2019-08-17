@@ -9,8 +9,8 @@ QUOI was intended to be a Chrome extension that could be used whenever a user st
 
 ## Goals and Inspiration
 As a CS student minoring in French, I've had (and still have) the opportunity to use multiple resources to aid me in learning French. Some of the most influential sites and apps I've used so far are:
-- Wordreference
-- Collins Dictionary
-- Google Translate
+- [Wordreference](https://www.wordreference.com/)
+- [Collins Dictionary (English <-> French)](https://www.collinsdictionary.com/dictionary/english-french)
+- [Google Translate](https://translate.google.ca/)
 
 With QUOI, I hope to not only gain hands-on experience with React, but to also create an app combining several features from the forementioned sites and apps. With this, I can maybe make a handy app for myself as well :)
