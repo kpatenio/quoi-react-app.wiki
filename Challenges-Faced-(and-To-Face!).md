@@ -34,6 +34,8 @@ Planned features:
 - Recently viewed terms
 - Favourites
 - Personal notes
+- collections
+- tags
 
 Other ideas in mind:
 - user accounts (requires a db)
