@@ -12,6 +12,15 @@ I hoped to use Google Cloud Platform's translation API, but there was a required
 - [Pons](https://en.pons.com/p/online-dictionary/developers/api)
 - [FreeDict](https://github.com/freedict/fd-dictionaries/wiki/FreeDict-API)
 
+## HTML content safety and styling concerns
+The API sends a long string of HTML content to the frontend. To display the content in React, using the DOM attribute `dangerouslySetInnerHTML` is the only known and official way to do so. This attribute isn't always safe to use due to potential exposure to cross-site scripting (XSS); the [official React documentation especially states this](https://reactjs.org/docs/dom-elements.html#dangerouslysetinnerhtml). In addition, the semantic markup of the content, in my opinion, wasn't the best structured - using only `<div>` and `<span>` tags with `id` and `class` selectors.
+
+To address XSS vulnerabilities, I used [DOMPurify](https://github.com/cure53/DOMPurify) to sanitize received content. As for styling, I considered 2 different approaches:
+1. Study how the content is structured and attempt to CSS style accordingly using the provided class selectors.
+2. Use another library like [html-react-parser](https://www.npmjs.com/package/html-react-parser) to parse through the content and replace tags and/or attributes when needed.
+
+I still haven't decided how to address the issues with styling.
+
 ## Overall structure (patterns, classes, etc.)
 Currently WIP. Some patterns to consider:
 - [MVC](https://www.tutorialspoint.com/design_pattern/mvc_pattern)
