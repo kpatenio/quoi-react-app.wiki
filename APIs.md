@@ -23,7 +23,7 @@ Examples (entry = 'board'): noun, transitive verb, intransitive verb
 Example (entry = 'board' -- wooden): planche f[.cit .lang_fr] 
 ```
 
-* `lbl`: Text inside _round_ brackets that provide **context** on how an English word would be used and what its translation would be in French according to that context. Note that this does **NOT** include anything with _also {some word}_.
+* `lbl`: Text inside _round_ brackets that provide **context** on how an English word would be used and what its translation would be in French according to that context. Note that this does **NOT** include anything with _also {some word}_. Found inside `sense`, and can be a sibling of `cit lang`, `re`, or another `lbl`.
 ```
 Example (entry = 'board'): (=committee) [.lbl]..., (nautical [.lbl], aviation [.lbl])
 ```
@@ -38,6 +38,10 @@ Example 2 (entry = 'board'): "on the board" [.re] --> "au tableau" [.sense -- fo
 ```
 
 #### Tag + attribute patterns
-##### `cit`
-* Usually found inside `re`s.
+`parent -> direct child 1, direct child 2 of parent & sibling of direct child 1` 
+
+* `hom` -> (first child) `sense`: first meaning within `hom`.
+* `hom` -> (first child) `sense` -> `lbl`, `cit lang`: `lbl` describes context of first `sense`; `cit lang` shows the translation + gender of the entry's first `sense` according to the current `lbl`.
+* `hom` -> (first child) `sense` -> `cit lang` -> `quote` -> `hi`: `quote` is the text, whereas `hi` is the gender - for the first `sense` of the entry.
+* `hom` -> `sense` -> `cit lang`, `re`-> `inline` -> `sense` -> `cit lang`: `re` is a phrase (in English) based on the entry's current `sense`. The `inline` is the actual phrase text without `;` in front of it. The `sense` and `cit lang` of `inline` are the section meaning and the translation of the `inline` respectively. 
 ***
