@@ -1,8 +1,15 @@
 # APIs
 A page containing additional information related to any APIs used in this project.
-## Collins Dictionary
+# Collins Dictionary
+The [Benedict version](https://www.collinsdictionary.com/api/collins-french-dictionary-benedict,65,HCA.html) of the Collins Dictionary API is currently used.
+
 ### Entries
-The Collins Dictionary API sends HTML content as a long string. The entry content usually consists of the following:
+The Collins Dictionary API sends HTML content as a long string.
+
+#### The `\"` escape characters
+You may have noticed that, whenever the API returns a string of HTML, the `\"` escape character for double quotes is included in tag attributes. Why? That is because the entire string of HTML utilizes double quotes - if we were to use double quotes for an attribute like `class="bob"`, the double quotes wrapping `bob` would not render. Thus, this is why we use the `\"` character and see `class=\"bob\"`.
+
+Note that if single quotes were used instead to wrap the entire string of HTML, using double quotes would have been fine! This might not be compatible for all programming languages, however. 
 
 #### Tags
 The only tags used (so far) are `h1`,`div`, and `span`. The `h1` tag is used for the entry word requested.
