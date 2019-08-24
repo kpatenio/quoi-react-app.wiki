@@ -1,5 +1,5 @@
 ## Cross-Origin Resource Sharing (CORS)
-Back when QUOI was intended to be a Chrome extension, the plan was to make QUOI parse through an English-French dictionary site and read it's HTML. The concept of [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS), to me at the time, was completely unheard of. It was then when I made that discovery that I decided to rely on an API.
+Back when QUOI was intended to be a Chrome extension, the plan was to make QUOI parse through an English-French dictionary site and read its HTML. The concept of [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS), to me at the time, was completely unheard of. It was then when I made that discovery that I decided to rely on an API.
 
 In the context of using Flask and React, CORS warnings were still encountered. Fortunately, `flask-CORS` allows the Flask backend and React frontend to communicate with each other.
 
