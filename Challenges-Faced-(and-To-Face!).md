@@ -4,7 +4,7 @@ Back when QUOI was intended to be a Chrome extension, the plan was to make QUOI 
 In the context of using Flask and React, CORS warnings were still encountered. Fortunately, `flask-CORS` allows the Flask backend and React frontend to communicate with each other.
 
 ## APIs
-I hoped to use Google Cloud Platform's translation API, but there was a required fee during the initial stages of QUOI. Alternatives needed to be considered, and I found the [Collins Dictionary API](https://www.collinsdictionary.com/api/) to be the best option. As of August 16, 2019, it appears that GCP [no longer has a required fee](https://cloud.google.com/translate/pricing) for its translation services, assuming that there is low usage. At the moment, QUOI will only use the Collins API - GCP translate or other APIs may be considered in future releases.
+I hoped to use Google Cloud Platform's translation API, but there was a required fee during the initial stages of QUOI. Alternatives needed to be considered, and I found the [Collins Dictionary API](https://www.collinsdictionary.com/api/) to be the best option. As of August 16, 2019, it appears that GCP [no longer has a required fee](https://cloud.google.com/translate/pricing) for its translation services, assuming that there is low usage. At the moment, QUOI will only use the Collins API - GCP translate or other APIs may be considered in future versions of the app.
 
 ### Other APIs discovered:
 - [Glosbe](https://glosbe.com/a-api) -- could not get API key. However, it might be possible to use without it.
