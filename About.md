@@ -14,4 +14,4 @@ As a CS student minoring in French, I always use multiple resources to improve m
 - [Google Translate](https://translate.google.ca/)
 - [Duolingo](https://www.duolingo.com/)
 
-With QUOI, I hope to not only gain hands-on experience with React, but to also create an app combining several features from the forementioned sites and apps. With this, I can maybe make a handy app for myself as well :)
+With QUOI, I hope to not only gain hands-on experience with React, but to also create an app combining several features from these apps and sites. Maybe I can make a handy app for myself as well :)
